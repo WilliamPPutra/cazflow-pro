@@ -8146,14 +8146,14 @@ const CazLicense = (() => {
     const wrap = document.createElement('div');
     wrap.innerHTML = `
       <!-- Trial banner -->
-      <div id="caz-trial-banner" class="fixed z-[9998] left-1/2 -translate-x-1/2 bottom-20 sm:bottom-6
-           flex items-center gap-3 bg-amber-50 dark:bg-amber-900/40 border border-amber-300 dark:border-amber-700
-           text-amber-900 dark:text-amber-100 rounded-full pl-4 pr-2 py-2 shadow-lg max-w-[92vw]">
-        <span class="text-sm font-semibold flex items-center gap-2">
+      <div id="caz-trial-banner" class="fixed z-[9998] left-3 right-3 sm:left-1/2 sm:right-auto sm:-translate-x-1/2 bottom-[76px] sm:bottom-6
+           flex items-center justify-between gap-3 bg-amber-50 dark:bg-amber-900/50 border border-amber-300 dark:border-amber-700
+           text-amber-900 dark:text-amber-100 rounded-2xl sm:rounded-full px-3.5 sm:pl-4 sm:pr-2 py-2.5 shadow-lg sm:max-w-[92vw]">
+        <span class="text-[13px] sm:text-sm font-semibold flex items-center gap-2 min-w-0">
           <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-          Trial mode — your data won't be saved
+          <span class="leading-snug">Trial mode — data won't be saved</span>
         </span>
-        <button id="caz-open-activate" class="text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-full px-3.5 py-1.5 transition-colors whitespace-nowrap">Activate</button>
+        <button id="caz-open-activate" class="flex-shrink-0 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-full px-4 py-1.5 transition-colors whitespace-nowrap">Activate</button>
       </div>
 
       <!-- Activation modal -->

@@ -1,6 +1,6 @@
 /* CazFlow Pro — service worker. Caches the app shell so it works fully offline.
    Bump CACHE when you change any bundled asset to force clients to update. */
-const CACHE = 'cazflow-v2';
+const CACHE = 'cazflow-v3';
 const ASSETS = [
   './',
   './index.html',
