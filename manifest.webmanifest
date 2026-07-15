@@ -1,0 +1,17 @@
+{
+  "name": "CazFlow Pro — Offline Bookkeeping",
+  "short_name": "CazFlow Pro",
+  "description": "100% offline bookkeeping, P&L, invoicing, CRM and receivables. Your data stays on your device.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0D1526",
+  "theme_color": "#0D1526",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

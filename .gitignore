@@ -1,0 +1,8 @@
+# ⛔ NEVER publish these — they contain (or generate) your secret signing key.
+_local/
+*.jwk.json
+issued-codes.txt
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
